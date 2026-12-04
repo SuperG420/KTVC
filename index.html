@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="lo">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Khammouane Technical and Vocational College</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #fffafd;
+  color: #34495e;
+  line-height: 1.7;
+}
+
+header {
+  background: white;
+  padding: 18px 7%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 12px #e9dce5;
+  flex-wrap: wrap;
+}
+
+.logo {
+  color: #db91b5;
+  font-size: 19px;
+  font-weight: bold;
+}
+
+nav {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  text-decoration: none;
+  color: #526779;
+  font-size: 14px;
+}
+
+nav a:hover {
+  color: #db91b5;
+}
+
+button {
+  background: #b9e4f2;
+  color: #34495e;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.hero {
+  min-height: 430px;
+  padding: 100px 8%;
+  text-align: center;
+  background: linear-gradient(135deg, #f9dde8, #d8f1f8);
+}
+
+.hero h1 {
+  font-size: 34px;
+  color: #526779;
+  margin-bottom: 15px;
+}
+
+.hero p {
+  font-size: 17px;
+  margin-bottom: 25px;
+}
+
+.section {
+  padding: 65px 8%;
+  text-align: center;
+}
+
+.section h2 {
+  color: #d78eae;
+  margin-bottom: 25px;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 22px;
+  margin-top: 30px;
+}
+
+.card {
+  background: white;
+  padding: 28px 20px;
+  border-radius: 18px;
+  box-shadow: 0 4px 18px #eadfe7;
+}
+
+.card h3 {
+  color: #6c9fb4;
+  margin-bottom: 12px;
+}
+
+.card p {
+  font-size: 14px;
+}
+
+.news {
+  background: #f1faff;
+}
+
+footer {
+  background: #34495e;
+  color: white;
+  text-align: center;
+  padding: 30px;
+}
+
+footer p {
+  font-size: 13px;
+  margin-top: 8px;
+}
+
+@media(max-width: 600px) {
+  header {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  nav {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .hero h1 {
+    font-size: 25px;
+  }
+
+  .hero {
+    padding: 75px 6%;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo">KTV College</div>
+
+  <nav>
+    <a href="#home" data-lo="ໜ້າຫຼັກ" data-en="Home">ໜ້າຫຼັກ</a>
+    <a href="#about" data-lo="ກ່ຽວກັບ" data-en="About">ກ່ຽວກັບ</a>
+    <a href="#programs" data-lo="ສາຂາວິຊາ" data-en="Programs">ສາຂາວິຊາ</a>
+    <a href="#news" data-lo="ຂ່າວສານ" data-en="News">ຂ່າວສານ</a>
+    <a href="#contact" data-lo="ຕິດຕໍ່" data-en="Contact">ຕິດຕໍ່</a>
+  </nav>
+
+  <button onclick="changeLanguage()" id="langBtn">English</button>
+</header>
+
+<section class="hero" id="home">
+  <h1 data-lo="ຍິນດີຕ້ອນຮັບສູ່ວິທະຍາໄລ"
+      data-en="Welcome to Our College">
+    ຍິນດີຕ້ອນຮັບສູ່ວິທະຍາໄລ
+  </h1>
+
+  <h2>
+    Khammouane Technical and Vocational College
+  </h2>
+
+  <p data-lo="ສ້າງຄວາມຮູ້ ສ້າງທັກສະ ສ້າງອະນາຄົດ"
+     data-en="Building Knowledge, Skills and Future">
+    ສ້າງຄວາມຮູ້ ສ້າງທັກສະ ສ້າງອະນາຄົດ
+  </p>
+
+  <button onclick="document.getElementById('about').scrollIntoView({behavior:'smooth'})"
+    data-lo="ຮູ້ຈັກພວກເຮົາ"
+    data-en="Learn More">
+    ຮູ້ຈັກພວກເຮົາ
+  </button>
+</section>
+
+<section class="section" id="about">
+  <h2 data-lo="ກ່ຽວກັບວິທະຍາໄລ"
+      data-en="About Our College">
+    ກ່ຽວກັບວິທະຍາໄລ
+  </h2>
+
+  <p data-lo="ວິທະຍາໄລເຕັກນິກວິຊາຊີບແຂວງຄຳມ່ວນ ເປັນສະຖານທີ່ສຶກສາທີ່ເນັ້ນການຮຽນຮູ້ ແລະພັດທະນາທັກສະວິຊາຊີບ."
+     data-en="Khammouane Technical and Vocational College is dedicated to learning and developing professional skills.">
+    ວິທະຍາໄລເຕັກນິກວິຊາຊີບແຂວງຄຳມ່ວນ ເປັນສະຖານທີ່ສຶກສາທີ່ເນັ້ນການຮຽນຮູ້ ແລະພັດທະນາທັກສະວິຊາຊີບ.
+  </p>
+</section>
+
+<section class="section" id="programs">
+  <h2 data-lo="ສາຂາວິຊາຮຽນ"
+      data-en="Study Programs">
+    ສາຂາວິຊາຮຽນ
+  </h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3>💻 IT</h3>
+      <p data-lo="ເຕັກໂນໂລຊີສາລະສົນເທດ"
+         data-en="Information Technology">
+        ເຕັກໂນໂລຊີສາລະສົນເທດ
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>⚙️ Engineering</h3>
+      <p data-lo="ວິສະວະກຳ"
+         data-en="Engineering">
+        ວິສະວະກຳ
+      </p>
+    </div>
+
+    <div class="card">
+      <h3>📊 Business</h3>
+      <p data-lo="ການບໍລິຫານທຸລະກິດ"
+         data-en="Business Administration">
+        ການບໍລິຫານທຸລະກິດ
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section news" id="news">
+  <h2 data-lo="ຂ່າວສານ ແລະ ປະກາດ"
+      data-en="News and Announcements">
+    ຂ່າວສານ ແລະ ປະກາດ
+  </h2>
+
+  <div class="cards">
+    <div class="card">
+      <h3 data-lo="ຂ່າວປະຊາສຳພັນ"
+          data-en="Announcements">
+        ຂ່າວປະຊາສຳພັນ
+      </h3>
+      <p data-lo="ອັບເດດຂ່າວສານຂອງວິທະຍາໄລ"
+         data-en="College updates and announcements">
+        ອັບເດດຂ່າວສານຂອງວິທະຍາໄລ
+      </p>
+    </div>
+
+    <div class="card">
+      <h3 data-lo="ກິດຈະກຳນັກຮຽນ"
+          data-en="Student Activities">
+        ກິດຈະກຳນັກຮຽນ
+      </h3>
+      <p data-lo="ກິດຈະກຳ ແລະຜົນງານຕ່າງໆ"
+         data-en="Student activities and achievements">
+        ກິດຈະກຳ ແລະຜົນງານຕ່າງໆ
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <h2 data-lo="ຕິດຕໍ່ພວກເຮົາ"
+      data-en="Contact Us">
+    ຕິດຕໍ່ພວກເຮົາ
+  </h2>
+
+  <p>Khammouane Technical and Vocational College</p>
+  <p data-lo="ແຂວງຄຳມ່ວນ, ສປປ ລາວ"
+     data-en="Khammouane Province, Lao PDR">
+    ແຂວງຄຳມ່ວນ, ສປປ ລາວ
+  </p>
+</section>
+
+<footer>
+  <h3>Khammouane Technical and Vocational College</h3>
+  <p>© 2026 All Rights Reserved.</p>
+</footer>
+
+<script>
+let currentLang = "lo";
+
+function changeLanguage() {
+  currentLang = currentLang === "lo" ? "en" : "lo";
+
+  document.querySelectorAll("[data-lo]").forEach(element => {
+    element.textContent = element.dataset[currentLang];
+  });
+
+  document.getElementById("langBtn").textContent =
+    currentLang === "lo" ? "English" : "ພາສາລາວ";
+
+  document.documentElement.lang = currentLang;
+}
+</script>
+
+</body>
+</html>
